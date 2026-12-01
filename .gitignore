@@ -1,0 +1,36 @@
+
+# Python virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Databricks local configuration
+.databricks/
+
+# Spark and streaming checkpoints
+checkpoints/
+spark-warehouse/
+
+# Generated data
+data/raw/
+data/processed/
+
+# Logs
+*.log
+
+# IDE and operating system
+.idea/
+.DS_Store
+Thumbs.db
